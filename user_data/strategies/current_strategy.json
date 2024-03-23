@@ -1,0 +1,37 @@
+{
+  "strategy_name": "CurrentStrategy",
+  "params": {
+    "max_open_trades": {
+      "max_open_trades": 6
+    },
+    "buy": {
+      "buy_rsi": 30,
+      "exit_short_rsi": 30
+    },
+    "sell": {
+      "sell_rsi": 70,
+      "short_rsi": 70
+    },
+    "protection": {},
+    "roi": {
+      "0": 0.037000000000000005,
+      "7": 0.016,
+      "18": 0.013,
+      "41": 0
+    },
+    "stoploss": {
+      "stoploss": -0.282
+    },
+    "trailing": {
+      "trailing_stop": true,
+      "trailing_stop_positive": 0.077,
+      "trailing_stop_positive_offset": 0.091,
+      "trailing_only_offset_is_reached": true
+    },
+    "ignore_roi_if_entry_signal": true,
+    "position_adjustment_enable": false,
+    "amend_last_stake_amount": true
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2024-03-20 07:22:10.798098+00:00"
+}
