@@ -44,21 +44,22 @@ class CurrentStrategy(IStrategy):
     # Minimal ROI designed for the strategy.
     # This attribute will be overridden if the config file contains "minimal_roi".
     # minuites : percentage
+    # ROI table:
     minimal_roi = {
-        "60": 0.1,
-        "30": 0.2,
-        "0": 0.4
+        "0": 0.004,
+        "7": 0.005,
+        "18": 0.006,
+        "39": 0
     }
 
-    # Optimal stoploss designed for the strategy.
-    # This attribute will be overridden if the config file contains "stoploss".
-    stoploss = -0.20
+    # Stoploss:
+    stoploss = -0.1
 
-    # Trailing stoploss
+    # Trailing stop:
     trailing_stop = True
-    trailing_stop_positive = 0.322
-    trailing_stop_positive_offset = 0.336
-    trailing_only_offset_is_reached = True
+    trailing_stop_positive = 0.042
+    trailing_stop_positive_offset = 0.141
+    trailing_only_offset_is_reached = False
 
     # Optimal timeframe for the strategy.
     timeframe = '1m'
@@ -78,7 +79,7 @@ class CurrentStrategy(IStrategy):
     exit_short_rsi = IntParameter(low=1, high=50, default=30, space='buy', optimize=True, load=True)
 
     # Number of candles the strategy requires before producing valid signals
-    startup_candle_count: int = 200
+    startup_candle_count: int = 100
 
     # Optional order type mapping.
     order_types = {
