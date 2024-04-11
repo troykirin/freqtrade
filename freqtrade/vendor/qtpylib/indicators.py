@@ -417,6 +417,18 @@ def macd(series, fast=3, slow=10, smooth=16):
 
 # ---------------------------------------------
 
+"""Calculates Bollinger Bands for the given series.
+
+Args:
+    series (pd.Series): The series to calculate Bollinger Bands for.
+    window (int): The window size for the moving average. Default is 20.
+    stds (int): The number of standard deviations for the bands. Default is 2.
+
+Returns:
+    pd.DataFrame: A DataFrame containing the upper, mid (moving average) and lower Bollinger Bands.
+"""
+
+
 def bollinger_bands(series, window=20, stds=2):
     ma = rolling_mean(series, window=window, min_periods=1)
     std = rolling_std(series, window=window, min_periods=1)
