@@ -2,7 +2,7 @@
   "strategy_name": "CurrentStrategy",
   "params": {
     "max_open_trades": {
-      "max_open_trades": 8
+      "max_open_trades": 5
     },
     "buy": {
       "buy_rsi": 30,
@@ -14,21 +14,21 @@
     },
     "protection": {},
     "roi": {
-      "0": 0.097,
-      "7": 0.04,
-      "18": 0.015,
+      "0": 0.08099999999999999,
+      "8": 0.03,
+      "18": 0.013,
       "39": 0
     },
     "stoploss": {
-      "stoploss": -0.343
+      "stoploss": -0.338
     },
     "trailing": {
       "trailing_stop": true,
-      "trailing_stop_positive": 0.042,
-      "trailing_stop_positive_offset": 0.14100000000000001,
-      "trailing_only_offset_is_reached": false
+      "trailing_stop_positive": 0.023,
+      "trailing_stop_positive_offset": 0.08199999999999999,
+      "trailing_only_offset_is_reached": true
     }
   },
   "ft_stratparam_v": 1,
-  "export_time": "2024-04-02 14:42:47.758328+00:00"
+  "export_time": "2024-04-25 01:39:07.540776+00:00"
 }
